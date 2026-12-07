@@ -1,5 +1,9 @@
 # Rinvex Repository
 
+> [!WARNING]
+> **This package is abandoned and no longer maintained.** It only supports Laravel 5, and the project it was based on, `rinvex/laravel-repositories`, was abandoned in 2020.
+> There is no direct replacement. Use Eloquent directly, or your own repository classes.
+
 **Rinvex Repository** is a simple, intuitive, and smart implementation of Active Repository with extremely flexible & granular caching system for Laravel, used to abstract the data layer, making applications more flexible to maintain.
 
 [![Latest Version](https://img.shields.io/packagist/v/deva7mad/laravel-repositories?label=version)](https://packagist.org/packages/deva7mad/laravel-repositories)
